@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07152f">
+  <meta name="color-scheme" content="dark">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="Uma celebração de fé, esperança e novos começos para 2027.">
+  <title>Feliz 2027 | Um novo tempo com Deus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Pular para o conteúdo</a>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="city-scene" id="cityScene" aria-hidden="true">
+    <div class="city-haze"></div>
+    <div class="city-layer city-far" id="cityFar"></div>
+    <div class="city-layer city-mid" id="cityMid"></div>
+    <div class="city-layer city-near" id="cityNear"></div>
+    <div class="city-road"><span></span><span></span><span></span></div>
+  </div>
+  <canvas id="skyCanvas" aria-hidden="true"></canvas>
+  <canvas id="fireworksCanvas" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Página inicial">
+      <span class="brand-mark">✦</span><span>UM NOVO TEMPO <small>COM DEUS</small></span>
+    </a>
+    <div class="top-actions">
+      <button class="glass-btn" id="musicBtn" type="button" aria-pressed="false">♫ <span>Música: off</span></button>
+      <button class="glass-btn" id="soundBtn" type="button" aria-pressed="true">◖ <span>Sons: on</span></button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="sideNav">☰</button>
+    </div>
+  </header>
+  <nav class="side-nav" id="sideNav" aria-label="Navegação principal">
+    <div class="nav-head"><span>Jornada 2027</span><button id="closeMenu" type="button" aria-label="Fechar menu">×</button></div>
+    <a href="#inicio">✦ Início</a><a href="#proposito">♡ Propósito</a><a href="#versiculo">✧ Palavra do ano</a>
+    <a href="#oracao">☼ Momento de oração</a><a href="#mensagem">✉ Mensagem</a>
+    <div class="nav-note">“Até aqui nos ajudou o Senhor.”<small>1 Samuel 7:12</small></div>
+  </nav>
+  <div class="nav-scrim" id="navScrim"></div>
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> 365 NOVAS OPORTUNIDADES DE VIVER PELA FÉ</p>
+        <p class="hero-kicker">Que venha um novo tempo</p>
+        <h1>Feliz Ano Novo<br><em>2027</em></h1>
+        <p class="hero-text">Um ano inteiro para recomeçar, fortalecer a fé e caminhar sob a direção de Deus.</p>
+        <div class="hero-verse">“Eis que faço novas todas as coisas.” <span>Apocalipse 21:5</span></div>
+        <div class="hero-buttons">
+          <a class="primary-btn" href="#proposito">Começar esta jornada <span>→</span></a>
+          <button class="outline-btn" id="fireworkBtn" type="button">✧ Show de fogos 3D</button>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Céu noturno iluminado por uma estrela">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="big-star">✦</div><div class="star-glow"></div>
+        <div class="horizon"></div>
+        <div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+        <div class="light-beam"></div>
+        <div class="art-caption"><span>2027</span><small>UM ANO DE FÉ, PAZ E ESPERANÇA</small></div>
+      </div>
+    </section>
+    <section class="countdown-panel section-wrap" aria-label="Contagem regressiva para 2027">
+      <div class="count-intro"><span class="mini-label">A CONTAGEM COMEÇOU</span><h2>O próximo capítulo<br><em>está chegando.</em></h2></div>
+      <div class="count-grid">
+        <div class="count-card"><strong id="days">000</strong><span>DIAS</span></div>
+        <div class="count-card"><strong id="hours">00</strong><span>HORAS</span></div>
+        <div class="count-card"><strong id="minutes">00</strong><span>MINUTOS</span></div>
+        <div class="count-card"><strong id="seconds">00</strong><span>SEGUNDOS</span></div>
+      </div>
+      <p class="count-message" id="countMessage">Prepare o coração para receber 2027.</p>
+    </section>
+    <section class="content-section section-wrap" id="proposito">
+      <div class="section-heading"><span class="mini-label">UM CONVITE PARA 2027</span><h2>Mais do que um ano novo.<br><em>Uma nova caminhada.</em></h2><p>Que cada dia seja vivido com propósito, gratidão e confiança naquele que renova todas as coisas.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon">✧</span><span class="feature-number">01</span><h3>Fé para avançar</h3><p>Mesmo sem conhecer todos os caminhos, podemos confiar em Deus a cada passo.</p><small>PROSSIGA COM FÉ</small></article>
+        <article class="feature-card featured"><span class="feature-icon">♡</span><span class="feature-number">02</span><h3>Amor para repartir</h3><p>Que nossas palavras, atitudes e escolhas sejam instrumentos de cuidado e esperança.</p><small>VIVA O AMOR</small></article>
+        <article class="feature-card"><span class="feature-icon">☼</span><span class="feature-number">03</span><h3>Esperança renovada</h3><p>Todo amanhecer traz a oportunidade de recomeçar e reconhecer a bondade do Senhor.</p><small>RENOVE A ESPERANÇA</small></article>
+      </div>
+    </section>
+    <section class="word-section" id="versiculo">
+      <div class="word-inner section-wrap">
+        <div class="word-decoration">“</div>
+        <span class="mini-label">PALAVRA PARA O SEU ANO</span>
+        <h2 id="verseText">O Senhor te abençoe e te guarde.</h2>
+        <p id="verseReference">Números 6:24</p>
+        <button class="outline-btn light" id="newVerse" type="button">Receber outra palavra <span>↗</span></button>
+      </div>
+      <div class="word-stars">✦　·　✧　·　✦</div>
+    </section>
+    <section class="prayer-section section-wrap" id="oracao">
+      <div class="prayer-icon">🙏</div>
+      <div><span class="mini-label">UM MOMENTO COM DEUS</span><h2>Vamos começar 2027<br><em>em oração?</em></h2>
+        <p>Senhor, entregamos este novo ano em Tuas mãos. Guia nossos passos, fortalece nossa fé, guarda nossas famílias e ensina-nos a viver com amor, sabedoria e gratidão. Que a Tua presença esteja conosco em cada novo dia. Amém.</p>
+        <button class="primary-btn" id="amenBtn" type="button">Amém! <span>♡</span></button>
+        <p class="amen-feedback" id="amenFeedback" aria-live="polite"></p>
+      </div>
+    </section>
+    <section class="message-section section-wrap" id="mensagem">
+      <span class="mini-label">UMA MENSAGEM ESPECIAL</span>
+      <h2>Que 2027 seja marcado<br>pela presença de <em>Jesus.</em></h2>
+      <p>Que não falte fé nos dias difíceis, gratidão nas pequenas conquistas e amor em cada encontro. Que Deus abençoe sua casa, sua família e todos os seus projetos.</p>
+      <div class="signature">Com carinho, <strong>Wilson \& Cleide</strong></div>
+      <button class="share-btn" id="shareBtn" type="button">↗ Compartilhar esta mensagem</button>
+    </section>
+  </main>
+  <footer><span class="footer-star">✦</span><p>© <span id="currentYear"> 2027</span> · Um novo tempo com Deus</p>
+  <small>Que Jesus seja o centro de cada novo começo.</small></footer>
+  <audio id="bgMusic" loop preload="none" src="audio/VITORIA.mp3"></audio>
+  <audio id="fireSound" preload="none" src="audio/fogos.mp3"></audio>
+  <script src="script.js" defer></script>
+</body>
+</html>

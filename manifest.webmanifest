@@ -1,0 +1,12 @@
+{
+  "name": "Feliz 2027 - Um Novo Tempo com Deus",
+  "short_name": "Feliz 2027",
+  "description": "Uma celebração de fé, esperança e novos começos.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07152f",
+  "theme_color": "#07152f",
+  "icons": []
+}
